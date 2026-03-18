@@ -1,0 +1,88 @@
+
+body{
+  font-family: "popins",sans-serif;
+}
+.navbar img{
+  width: 70px;
+  padding: 10px;
+}
+ul{
+  display: flex;
+  list-style: none;
+}
+
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-weight: 600;
+  border-bottom: 1px solid red;
+}
+ul li{
+  margin-right: 50px;
+
+}
+.btn1{
+  margin-right: 50px;
+  background-color: red;
+  border: 0;
+  color: white;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn1:hover{
+  background-color: transparent;
+  border: 1px solid red;
+  color: red;
+}
+.hero{
+  display: flex;
+  align-items: center;
+}
+.left{
+  margin-left: 100px;
+}
+.tittle{
+  font-size: 90px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+left p{
+  font-size: 10px;
+  font-weight: 500;
+}
+.btns{
+  margin-top: 30px;
+
+}
+.btn2{
+  margin-right: 50px;
+  background-color: red;
+  border: 0;
+  color: white;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn2{
+ background-color: transparent;
+  border: 1px solid red;
+  color: red; 
+}
+.social{
+  margin: 20px;
+}
+.social-icons{
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+.social-1{
+  font-size: 19px;
+}
+.social-icons img{
+  width: 40px;
+}
